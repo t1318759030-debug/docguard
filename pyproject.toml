@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docguard"
+version = "0.1.0"
+description = "DocGuard 文档红线质检器：纯本地、零依赖的文档质检 CLI（夸大承诺/证据缺失/价格交期承诺/敏感信息）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+docguard = "docguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["docguard*"]
+
+[tool.setuptools.package-data]
+docguard = ["rules/*.json"]
